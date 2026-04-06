@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trenchfront 2D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <h1>Trenchfront 2D</h1>
+      <div id="hud" class="hud"></div>
+    </header>
+
+    <main class="layout">
+      <section id="prepPanel" class="panel prep-panel">
+        <h2>Préparation de l’arsenal</h2>
+        <p class="muted">Compose ton escouade Bleue avant chaque vague (budget limité).</p>
+        <div id="unitCards" class="unit-cards"></div>
+        <div class="prep-summary">
+          <div id="squadSummary"></div>
+          <div class="prep-actions">
+            <button id="clearBtn" class="btn secondary">Vider</button>
+            <button id="infinitePointsBtn" class="btn secondary">Points illimités: OFF</button>
+            <button id="startBtn" class="btn primary">Démarrer la bataille</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="battlefield-wrap">
+        <canvas id="gameCanvas" width="1280" height="600" aria-label="Champ de bataille"></canvas>
+      </section>
+    </main>
+  </div>
+
+  <div id="endScreen" class="end-screen hidden">
+    <div class="end-card">
+      <h2 id="endTitle">Fin de bataille</h2>
+      <p id="endStats"></p>
+      <button id="replayBtn" class="btn primary">Rejouer</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
